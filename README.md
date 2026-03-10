@@ -12,4 +12,4 @@
 
 I’m a **Software Architect** based in Barcelona, with more than 20 years of experience designing and delivering enterprise-grade solutions in **MedTech, Retail, Banking, and Telecommunications**.  
 
-My expertise spans **Java technologies**, modern **microservices architectures**, and compliance with **Medical Device Regulations**. I’m passionate about applying technology to create impact in healthcare and thrive in collaborative environments where innovation and quality matter.  
+My expertise spans **Java technologies**, modern **microservices architectures**, and **highly regulated environments**. I’m passionate about applying technology to create meaningful impact and thrive in collaborative cultures where innovation and quality matter.  
